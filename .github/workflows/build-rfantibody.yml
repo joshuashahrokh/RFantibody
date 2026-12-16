@@ -33,5 +33,6 @@ jobs:
         uses: docker/build-push-action@v6
         with:
           context: .
+          file: ./Dockerfile.complete
           push: true
           tags: ghcr.io/joshuashahrokh/rfantibody:latest
